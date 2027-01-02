@@ -8,10 +8,8 @@ public class LearningApplication {
 
 	public static void main(String[] args) {
 
-		var ctx = SpringApplication.run(LearningApplication.class, args);
+	SpringApplication.run(LearningApplication.class, args);
 
-		MyFirstService myFirstService = ctx.getBean(MyFirstService.class);
-		System.out.println(myFirstService.tellAStory());
 	}
 
 
